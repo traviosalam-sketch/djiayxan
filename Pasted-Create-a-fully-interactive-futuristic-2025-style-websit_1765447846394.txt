@@ -1,0 +1,96 @@
+Create a fully interactive, futuristic 2025-style website concept for a premium DJI drone distributor.
+The website must include advanced 3D animations, smooth scroll-triggered transitions, parallax drone movements, dynamically morphing UI elements, glassmorphism sections, neon reflections, and high-contrast cinematic lighting.
+Use a clean white–dark hybrid aesthetic with lightweight gradients and subtle blue/gray DJI-style tones.
+
+The website should feel ultra-modern, fluid, and technology-focused—similar to Apple, DJI, and Tesla design trends combined.
+Include micro-interactions, hover animations, floating 3D drones, depth-based blur layers, and soft shadow realism.
+All content text inside the website must be in Azerbaijani language (as provided below).
+
+Page Structure to Generate:
+1) Hero Section — Fullscreen 3D Drone Animation
+
+Large rotating 3D DJI drone model
+
+Soft atmospheric lighting + motion blur
+
+Scroll-down arrow with floating particle effects
+
+Azerbaijani text to insert:
+
+Başlıq: “DJI Dronları – Peşəkar uçuşun yeni səviyyəsi”
+
+Alt mətn: “Rəsmi distribütordan ən son dron modelləri, aksesuarlar və texniki dəstək.”
+
+Button 1: “Dronlara bax”
+
+Button 2: “Bizimlə əlaqə”
+
+2) Products Section — Dynamic 3D Cards
+
+Each drone card flips in 3D on hover.
+Include animated specs expanding on click.
+
+Azerbaijani text to insert:
+
+Bölmə başlığı: “Məhsullarımız”
+
+Product examples (text to include):
+
+DJI Mavic 3 Pro – “Peşəkar çəkilişlər üçün ən güclü seçim.”
+
+DJI Mini 4 Pro – “Ultra yüngül, güclü və səyahətlər üçün ideal.”
+
+DJI Air 3 – “İki kameralı sistemlə möhtəşəm təsvir keyfiyyəti.”
+
+3) Company Section — Smooth Fade-in Story Animation
+
+Background slowly morphs; drone blueprint lines animate.
+
+Azerbaijani text:
+
+Başlıq: “Biz kimik?”
+
+Mətn:
+“Biz DJI dronlarının rəsmi təchizatçısıyıq. Peşəkar çəkilişlər, sənaye inspeksiyası, xəritələmə və təhlükəsizlik sahələri üçün tam həllər təqdim edirik.”
+
+4) Support / Contact Section — Chat + FAQ Animation
+
+Modern customer-support panel with floating UI bubbles.
+
+Azerbaijani text:
+
+Başlıq: “Dəstək xidməti”
+
+Alt mətn: “Dron seçimi, texniki xidmət və problemlərin həlli üçün bizə yaza bilərsiniz.”
+
+Button: “Canlı dəstəyə yaz”
+
+5) Footer — Minimalistic Glassmorphism
+
+3D mesh background + soft neon lines.
+
+Azerbaijani text:
+
+Bölmələr:
+Haqqımızda | Məhsullar | Dəstək | Əlaqə
+
+Kiçik mətn:
+“© 2025 DJI Rəsmi Distribyutor – Bütün hüquqlar qorunur.”
+
+Overall Visual Style Requirements
+
+3D drone models (Spline-style)
+
+Scroll-based camera movement
+
+Parallax layers
+
+Floating particles & soft fog (DJI aesthetic)
+
+Ultra-clean typography
+
+High frame-rate animations
+
+Smooth easing curves
+
+Premium technology feel
